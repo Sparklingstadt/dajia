@@ -1,0 +1,13 @@
+# Read about fixtures at https://api.rubyonrails.org/classes/ActiveRecord/FixtureSet.html
+
+one:
+  kind: MyString
+  week: 1
+  is_every_week: false
+  off_date: one
+
+two:
+  kind: MyString
+  week: 1
+  is_every_week: false
+  off_date: two
