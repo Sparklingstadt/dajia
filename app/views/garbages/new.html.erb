@@ -1,0 +1,23 @@
+<h1>ゴミの日を登録</h1>
+<%= form_with model: @garbage do |f| %>
+  <% @garbage.errors.full_messages.each do |message| %>
+    <p><%= message %></p>
+  <% end %>
+  <p>
+    <%= f.label :kind, "種類" %>
+    <%= f.text_field :kind %>
+  </p>
+  <p>
+    <%= f.label :is_every_week %>
+    <%= f.checkbox :is_every_week %>
+  </p>
+  <p>
+    <%= f.label :week %>
+    <%= f.number_field :week %>
+  </p>
+  <p>
+    <%= f.label :day %>
+    <%= f.select :day, Garbage::DAYS.each.with_index(1).to_a %>
+  </p>
+  <%= f.submit "登録" %>
+<% end %>

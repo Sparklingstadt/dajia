@@ -4,8 +4,10 @@ one:
   kind: MyString
   week: 1
   is_every_week: false
+  day: 2
 
 two:
   kind: MyString
   week: 1
   is_every_week: false
+  day: 3

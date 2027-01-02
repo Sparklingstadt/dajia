@@ -31,5 +31,3 @@ class GarbageTest < ActiveSupport::TestCase
     assert_equal "第2水曜", g.schedule_label
   end
 end
-
-
