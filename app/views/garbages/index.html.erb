@@ -3,9 +3,7 @@
   <% @garbages.each do |garbage| %>
     <li>
       <%= garbage.kind %>
-      <%= garbage.week %>
-      <%= garbage.is_every_week %>
-      <%= garbage.day %>
+      <%= garbage.schedule_label %>
     </li>
   <% end %>
 </ul>
